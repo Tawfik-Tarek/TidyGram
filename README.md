@@ -33,11 +33,11 @@
 ## How It Works
 
 1. **Download and install:** Windows (.exe) and macOS (.dmg) supported
-2. **Launch the app:** Login with your Telegram account (credentials never leave your device)
+2. **Launch the app:** Login with your Telegram account.
 3. **Select chats or groups:** Filter/search and multi-select with checkboxes
 4. **Choose your action:** Bulk leave, delete, or archive as needed
 
-All operations comply with Telegram's rate limits—no bans, no spam, no funny business.
+All operations comply with Telegram's rate limits.
 
 ---
 
